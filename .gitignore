@@ -1,3 +1,49 @@
-*
-!data/
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+
+# Mantener las carpetas necesarias pero ignorar su contenido
+/storage/framework/cache/.gitignore
+/storage/framework/sessions/.gitignore
+/storage/framework/views/.gitignore
+/storage/logs/.gitignore
+
+# Archivos específicos de Windows
+Thumbs.db
+desktop.ini
+
+# Archivos de sistema macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Archivos de dependencias y compilados
+/public/build
+/public/css
+/public/js
+/public/mix-manifest.json
+
+# Permitir que estos archivos se suban al repositorio
+!public/favicon.ico
+!public/robots.txt
+!public/index.php
 !.gitignore
+!.env.example
